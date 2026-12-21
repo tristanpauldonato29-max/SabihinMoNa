@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SabihinMoNa - Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="header">
+  <div class="brand">
+    <img src="1.png"/>
+  </div> 
+  <p>
+    <a href="index.html">Home</a> |
+    <a href="about.html">About</a>
+  </p>
+  </div>
+
+  <div class="container">
+    <h1>Send an Anonymous Message</h1>
+    <p>Write something below. You do not need to put your name.</p>
+
+    <div class="box">
+      <form id="messageForm">
+        <label>Category:</label><br>
+        <select id="category">
+          <option value="General">General</option>
+          <option value="Question">Question</option>
+          <option value="Confession">Confession</option>
+          <option value="Appreciation">Appreciation</option>
+        </select><br><br>
+
+        <label>Your Message:</label><br>
+        <textarea id="message" rows="4" cols="40" placeholder="Type your message here..."></textarea><br><br>
+
+        <button type="submit">Send Message</button>
+      </form>
+
+      <p id="notice"></p>
+    </div>
+
+    <br>
+
+    <h3>Sent Messages:</h3>
+    <div id="messageList">
+      <p>No messages yet.</p>
+    </div>
+
+    <br>
+<button id="clearBtn">Clear All Messages</button>
+  </div>
+
+  <div class="footer">
+    <p>SabihinMoNa &copy; 2026</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
